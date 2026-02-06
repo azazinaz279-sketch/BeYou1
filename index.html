@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>BeYou</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #050505;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        user-select: none;
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+      .app-container {
+        max-width: 480px;
+        margin: 0 auto;
+        min-height: 100vh;
+        background: #0a0b10;
+        position: relative;
+        box-shadow: 0 0 100px rgba(0,0,0,0.8);
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      @keyframes shake {
+        0%, 100% { transform: translate(0, 0) rotate(0); }
+        25% { transform: translate(-10px, 10px) rotate(-2deg); }
+        50% { transform: translate(10px, -10px) rotate(2deg); }
+        75% { transform: translate(-10px, -10px) rotate(-2deg); }
+      }
+      .animate-shake {
+        animation: shake 0.2s infinite;
+      }
+      @keyframes marquee {
+        0% { transform: translateX(100%); }
+        100% { transform: translateX(-150%); }
+      }
+      .marquee-text {
+        animation: marquee 10s linear infinite;
+      }
+      @keyframes fade-in {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+      }
+      .animate-fade-in {
+        animation: fade-in 0.3s ease-out forwards;
+      }
+      .animate-spin-slow {
+        animation: spin 8s linear infinite;
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      /* GIFT ANIMATIONS */
+      .gift-anim-crack { animation: crack 0.5s ease-in-out infinite alternate; }
+      @keyframes crack { from { transform: scale(1); } to { transform: scale(1.1) rotate(5deg); } }
+      
+      .gift-anim-slap { animation: slap 0.3s ease-in-out infinite; }
+      @keyframes slap { 0% { transform: rotate(0); } 50% { transform: rotate(-30deg) scale(1.3); } 100% { transform: rotate(0); } }
+      
+      .gift-anim-splash { animation: splash 1s ease-out infinite; }
+      @keyframes splash { 0% { transform: translateY(0) scale(1); opacity: 1; } 100% { transform: translateY(-40px) scale(1.5); opacity: 0; } }
+
+      .gift-anim-bloom { animation: bloom 2s ease-in-out infinite; }
+      @keyframes bloom { 0% { transform: scale(0.5); opacity: 0; } 50% { transform: scale(1.2); opacity: 1; } 100% { transform: scale(1.5); opacity: 0; } }
+
+      .gift-anim-smooch { animation: smooch 0.8s ease-in-out infinite; }
+      @keyframes smooch { 0% { transform: scale(1); } 50% { transform: scale(1.3) rotate(15deg); filter: drop-shadow(0 0 8px pink); } 100% { transform: scale(1); } }
+
+      .text-fire-style {
+        color: #ff9d00;
+        text-shadow: 0 0 10px #ff0000, 0 0 20px #ff9100;
+        font-style: italic;
+        font-weight: 900;
+        animation: fire-pulse 1.2s infinite alternate;
+      }
+      @keyframes fire-pulse {
+        from { filter: drop-shadow(0 0 2px #ff4d00); transform: scale(1); }
+        to { filter: drop-shadow(0 0 5px #ff0000); transform: scale(1.01); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

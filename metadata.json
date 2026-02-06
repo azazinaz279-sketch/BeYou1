@@ -1,0 +1,9 @@
+
+{
+  "name": "BeYou - Social Gaming & Voice Rooms",
+  "description": "A high-fidelity social gaming platform similar to WePlay and Bigo, featuring account creation, game rooms, and voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
